@@ -1,0 +1,292 @@
+[colab-lean] EXEC_STARTED
+[colab-lean] warm sync (fc_arxiv_2611_14913_poly_vdw_v1_work): changed=216 unchanged=0 removed=0
+[colab-lean] $ lake exe cache get
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+info: plausible: materializing new dependency
+info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+info: batteries: materializing new dependency
+info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+info: Cli: materializing new dependency
+info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+✔ [3/62] Built Cache.Cli (232ms)
+✔ [7/62] Built Cache.Lean (295ms)
+✔ [9/62] Built Cache.Env (272ms)
+✔ [11/62] Built Cache.Cli:c.o (247ms)
+✔ [12/62] Built Cache.Lean:c.o (227ms)
+✔ [13/62] Built Cache.Infra (256ms)
+✔ [15/62] Built Cache.Env:c.o (219ms)
+✔ [16/62] Built Cache.Infra:c.o (179ms)
+✔ [17/62] Built Batteries.Tactic.OpenPrivate (843ms)
+✔ [19/62] Built Cache.Location (346ms)
+✔ [21/62] Built Cache.Location:c.o (256ms)
+✔ [22/62] Built Cache.IO (1.2s)
+✔ [24/62] Built Batteries.Tactic.OpenPrivate:c.o (1.2s)
+✔ [25/62] Built Cache.Hashing (500ms)
+✔ [27/62] Built Cache.Hashing:c.o (646ms)
+✔ [28/62] Built Cache.IO:c.o (1.8s)
+✔ [29/62] Built Cache.Requests (1.7s)
+✔ [31/62] Built Cache.Marker (264ms)
+✔ [33/62] Built Cache.Marker:c.o (218ms)
+✔ [34/62] Built Cache.Upload.Curl (396ms)
+✔ [36/62] Built Cache.Upload.Rclone (464ms)
+✔ [38/62] Built Cache.Query (440ms)
+✔ [40/62] Built Cache.Upload.Curl:c.o (291ms)
+✔ [41/62] Built Cache.Upload.Azure (463ms)
+✔ [43/62] Built Cache.Warning (437ms)
+✔ [45/62] Built Cache.Upload.Rclone:c.o (425ms)
+✔ [46/62] Built Cache.Query:c.o (449ms)
+✔ [47/62] Built Cache.Upload.S3 (541ms)
+✔ [49/62] Built Cache.Upload.Azure:c.o (169ms)
+✔ [50/62] Built Cache.Warning:c.o (374ms)
+✔ [51/62] Built Cache.Upload.Defs (316ms)
+✔ [53/62] Built Cache.Upload.S3:c.o (353ms)
+✔ [54/62] Built Cache.Upload.Defs:c.o (177ms)
+✔ [55/62] Built Cache.Upload (256ms)
+✔ [57/62] Built Cache.Upload:c.o (131ms)
+✔ [58/62] Built Cache.Main (778ms)
+✔ [60/62] Built Cache.Requests:c.o (3.3s)
+✔ [61/62] Built Cache.Main:c.o (1.1s)
+✔ [62/62] Built cache:exe (2.8s)
+[colab-lean] heartbeat elapsed=75s
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 9116 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 9116 already-cached file(s)
+Completed successfully in 27266 ms!
+[colab-lean] $ lake build
+✔ [18250/18467] Built PolyVdW.Model (2.9s)
+⚠ [18252/18467] Built Challenge (3.0s)
+warning: Challenge.lean:44:8: declaration uses `sorry`
+✔ [18255/18467] Built PolyVdW.Engine (3.1s)
+✔ [18257/18467] Built PolyVdW.NonVacuity (3.2s)
+✔ [18259/18467] Built PolyVdW.Lower (3.8s)
+✔ [18261/18467] Built PolyVdW.Sound (3.1s)
+✔ [18263/18467] Built PolyVdW.Check (2.7s)
+✔ [18265/18467] Built PolyVdW.Data (7.0s)
+[colab-lean] heartbeat elapsed=125s
+✔ [18267/18467] Built PolyVdW.FarPart3 (30s)
+✔ [18268/18467] Built PolyVdW.FarPart0 (31s)
+✔ [18269/18467] Built PolyVdW.NearPart1 (32s)
+✔ [18270/18467] Built PolyVdW.FarPart2 (32s)
+✔ [18271/18467] Built PolyVdW.NearPart3 (32s)
+✔ [18273/18467] Built PolyVdW.NearPart2 (32s)
+✔ [18274/18467] Built PolyVdW.FarPart1 (33s)
+✔ [18275/18467] Built PolyVdW.NearPart0 (34s)
+✔ [18277/18467] Built PolyVdW.J8Part0 (4.6s)
+✔ [18279/18467] Built PolyVdW.J7Part0 (4.5s)
+✔ [18287/18467] Built PolyVdW.J6Part0 (4.7s)
+✔ [18288/18467] Built PolyVdW.J3Part0 (4.4s)
+✔ [18289/18467] Built PolyVdW.J5Part0 (5.4s)
+✔ [18290/18467] Built PolyVdW.J2Part0 (5.0s)
+✔ [18291/18467] Built PolyVdW.J4Part0 (6.2s)
+✔ [18293/18467] Built PolyVdW.J1Part0 (4.4s)
+✔ [18294/18467] Built PolyVdW.Adjacency (4.6s)
+✔ [18296/18467] Built PolyVdW.FarPart7 (31s)
+✔ [18298/18467] Built PolyVdW.NearPart5 (31s)
+✔ [18304/18467] Built PolyVdW.FarPart6 (31s)
+✔ [18307/18467] Built PolyVdW.FarPart4 (32s)
+✔ [18308/18467] Built PolyVdW.FarPart5 (31s)
+✔ [18309/18467] Built PolyVdW.NearPart7 (32s)
+✔ [18310/18467] Built PolyVdW.J8Tree (4.4s)
+✔ [18311/18467] Built PolyVdW.NearPart4 (32s)
+✔ [18312/18467] Built PolyVdW.NearPart6 (33s)
+✔ [18314/18467] Built PolyVdW.J7Tree (4.4s)
+✔ [18315/18467] Built PolyVdW.J6Tree (4.5s)
+✔ [18316/18467] Built PolyVdW.J3Tree (4.4s)
+✔ [18317/18467] Built PolyVdW.J5Tree (4.5s)
+✔ [18318/18467] Built PolyVdW.J2Tree (4.6s)
+✔ [18319/18467] Built PolyVdW.J4Tree (4.4s)
+✔ [18320/18467] Built PolyVdW.J1Tree (4.7s)
+✔ [18321/18467] Built PolyVdW.J7Edges (11s)
+✔ [18322/18467] Built PolyVdW.J8Edges (12s)
+✔ [18323/18467] Built PolyVdW.J5Edges (10s)
+✔ [18324/18467] Built PolyVdW.J6Edges (12s)
+✔ [18325/18467] Built PolyVdW.J4Edges (12s)
+✔ [18327/18467] Built PolyVdW.J3Edges (11s)
+✔ [18330/18467] Built PolyVdW.J2Edges (12s)
+✔ [18347/18467] Built PolyVdW.J1Edges (12s)
+✔ [18348/18467] Built PolyVdW.Geometry (6.8s)
+✔ [18349/18467] Built PolyVdW.FarEdges (21s)
+✔ [18350/18467] Built PolyVdW.NearEdges (24s)
+✔ [18355/18467] Built PolyVdW.FarPart11 (31s)
+✔ [18357/18467] Built PolyVdW.FarPart10 (32s)
+✔ [18358/18467] Built PolyVdW.NearPart9 (34s)
+✔ [18361/18467] Built PolyVdW.FarPart8 (32s)
+✔ [18363/18467] Built PolyVdW.FarPart9 (32s)
+✔ [18365/18467] Built PolyVdW.NearPart11 (32s)
+✔ [18366/18467] Built PolyVdW.Strip (13s)
+✔ [18369/18467] Built PolyVdW.NearPart8 (34s)
+✔ [18371/18467] Built PolyVdW.NearPart10 (37s)
+✔ [18373/18467] Built PolyVdW.Block (7.1s)
+✔ [18375/18467] Built PolyVdW.FarPart15 (32s)
+✔ [18377/18467] Built PolyVdW.FarPart14 (32s)
+✔ [18378/18467] Built PolyVdW.FarPart12 (33s)
+✔ [18381/18467] Built PolyVdW.NearPart13 (36s)
+✔ [18382/18467] Built PolyVdW.Finish (5.3s)
+✔ [18385/18467] Built PolyVdW.FarPart13 (33s)
+✔ [18387/18467] Built PolyVdW.NearPart15 (35s)
+✔ [18389/18467] Built PolyVdW.NearPart14 (33s)
+✔ [18391/18467] Built PolyVdW.NearPart12 (35s)
+✔ [18393/18467] Built PolyVdW.FarPart19 (34s)
+✔ [18395/18467] Built PolyVdW.FarPart18 (33s)
+✔ [18397/18467] Built PolyVdW.NearPart17 (32s)
+✔ [18399/18467] Built PolyVdW.FarPart16 (33s)
+✔ [18401/18467] Built PolyVdW.FarPart17 (32s)
+✔ [18403/18467] Built PolyVdW.NearPart19 (34s)
+✔ [18405/18467] Built PolyVdW.NearPart18 (32s)
+✔ [18407/18467] Built PolyVdW.NearPart16 (34s)
+✔ [18409/18467] Built PolyVdW.FarPart23 (32s)
+✔ [18411/18467] Built PolyVdW.FarPart22 (31s)
+✔ [18413/18467] Built PolyVdW.FarPart20 (33s)
+✔ [18415/18467] Built PolyVdW.FarPart21 (32s)
+✔ [18417/18467] Built PolyVdW.NearPart21 (34s)
+✔ [18419/18467] Built PolyVdW.NearPart23 (35s)
+✔ [18421/18467] Built PolyVdW.NearPart22 (31s)
+✔ [18423/18467] Built PolyVdW.FarPart26 (28s)
+✔ [18425/18467] Built PolyVdW.NearPart20 (32s)
+✔ [18427/18467] Built PolyVdW.FarPart27 (29s)
+✔ [18429/18467] Built PolyVdW.FarPart25 (29s)
+✔ [18431/18467] Built PolyVdW.FarPart24 (29s)
+✔ [18433/18467] Built PolyVdW.NearPart25 (30s)
+✔ [18435/18467] Built PolyVdW.FarPart31 (23s)
+✔ [18437/18467] Built PolyVdW.FarPart30 (24s)
+✔ [18439/18467] Built PolyVdW.FarPart28 (22s)
+✔ [18441/18467] Built PolyVdW.NearPart24 (28s)
+✔ [18443/18467] Built PolyVdW.FarPart29 (25s)
+✔ [18445/18467] Built PolyVdW.NearTree (8.2s)
+✔ [18447/18467] Built PolyVdW.FarPart35 (23s)
+✔ [18449/18467] Built PolyVdW.FarPart34 (23s)
+✔ [18451/18467] Built PolyVdW.FarPart32 (22s)
+✔ [18453/18467] Built PolyVdW.FarPart33 (21s)
+✔ [18455/18467] Built PolyVdW.FarPart38 (13s)
+✔ [18457/18467] Built PolyVdW.FarPart36 (19s)
+✔ [18459/18467] Built PolyVdW.FarPart37 (18s)
+✔ [18461/18467] Built PolyVdW.FarTree (7.6s)
+✔ [18463/18467] Built PolyVdW (2.6s)
+✔ [18465/18467] Built Solution (2.7s)
+Build completed successfully (18467 jobs).
+[colab-lean] $ lake env lean /content/math_work/fc_arxiv_2611_14913_poly_vdw_v1_work/lean_project/AuditCheck.lean
+Arxiv2611_14913.optimal_coefficient_eq_57 : IsLeast {C | Arxiv2611_14913.IsLinearCoefficient C} 57
+'Arxiv2611_14913.optimal_coefficient_eq_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+[colab-lean] $ lake comparator --config comparator.json
+error: `lake comparator` needs `bwrap` to sandbox the code it checks, and it was not found.
+
+  Install `bubblewrap` from your distribution and put `bwrap` on PATH, or set
+  COMPARATOR_BWRAP to its full path. It needs either unprivileged user
+  namespaces or a `bwrap` installed setuid root, which is how distributions
+  that disable them ship it.
+[colab-lean] $ lake comparator --config comparator.json --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:44:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Arxiv2611_14913.optimal_coefficient_eq_57, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18464 jobs).
+[colab-lean] heartbeat elapsed=500s
+[colab-lean] heartbeat elapsed=525s
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Arxiv2611_14913.optimal_coefficient_eq_57, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+[colab-lean] heartbeat elapsed=575s
+[colab-lean] heartbeat elapsed=600s
+[colab-lean] heartbeat elapsed=625s
+[colab-lean] heartbeat elapsed=650s
+[colab-lean] heartbeat elapsed=675s
+[colab-lean] heartbeat elapsed=700s
+[colab-lean] heartbeat elapsed=725s
+[colab-lean] heartbeat elapsed=750s
+[colab-lean] heartbeat elapsed=775s
+[colab-lean] heartbeat elapsed=800s
+[colab-lean] heartbeat elapsed=825s
+[colab-lean] heartbeat elapsed=850s
+[colab-lean] heartbeat elapsed=875s
+[colab-lean] heartbeat elapsed=900s
+[colab-lean] heartbeat elapsed=925s
+[colab-lean] heartbeat elapsed=950s
+[colab-lean] heartbeat elapsed=975s
+[colab-lean] heartbeat elapsed=1000s
+[colab-lean] heartbeat elapsed=1025s
+[colab-lean] heartbeat elapsed=1050s
+[colab-lean] heartbeat elapsed=1075s
+[colab-lean] heartbeat elapsed=1100s
+[colab-lean] heartbeat elapsed=1125s
+[colab-lean] heartbeat elapsed=1150s
+[colab-lean] heartbeat elapsed=1175s
+[colab-lean] heartbeat elapsed=1200s
+[colab-lean] heartbeat elapsed=1225s
+[colab-lean] heartbeat elapsed=1250s
+[colab-lean] heartbeat elapsed=1275s
+[colab-lean] heartbeat elapsed=1300s
+[colab-lean] heartbeat elapsed=1325s
+[colab-lean] heartbeat elapsed=1350s
+[colab-lean] heartbeat elapsed=1375s
+[colab-lean] heartbeat elapsed=1400s
+[colab-lean] heartbeat elapsed=1425s
+[colab-lean] heartbeat elapsed=1450s
+[colab-lean] heartbeat elapsed=1475s
+[colab-lean] heartbeat elapsed=1500s
+[colab-lean] heartbeat elapsed=1525s
+[colab-lean] heartbeat elapsed=1550s
+[colab-lean] heartbeat elapsed=1575s
+[colab-lean] heartbeat elapsed=1600s
+[colab-lean] heartbeat elapsed=1625s
+[colab-lean] heartbeat elapsed=1650s
+[colab-lean] heartbeat elapsed=1675s
+[colab-lean] heartbeat elapsed=1700s
+[colab-lean] heartbeat elapsed=1725s
+[colab-lean] heartbeat elapsed=1750s
+[colab-lean] heartbeat elapsed=1775s
+[colab-lean] heartbeat elapsed=1800s
+[colab-lean] heartbeat elapsed=1825s
+Lean default kernel accepts the solution
+Your solution is okay!
+{
+  "ok": true,
+  "lean_root": "/content/math_work/fc_arxiv_2611_14913_poly_vdw_v1_work/lean_project",
+  "warm_mode": true,
+  "warm_cache_hit": false,
+  "sync_stats": {
+    "changed": 216,
+    "unchanged": 0,
+    "removed": 0
+  },
+  "targets": [],
+  "cache_get_rc": 0,
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "forbidden_hits": [],
+  "axioms_by_theorem": {
+    "Arxiv2611_14913.optimal_coefficient_eq_57": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bad_axioms": {},
+  "elapsed_seconds": 1842.42
+}
+MATH_JOB_EXIT_CODE=0

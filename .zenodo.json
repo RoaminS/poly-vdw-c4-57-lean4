@@ -1,0 +1,44 @@
+{
+  "title": "Formal Proof of the Optimal Four-Color Quadratic Polynomial van der Waerden Coefficient (C_4 = 57) in Lean 4",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 formalization (v4.36.0, Mathlib fc4f59e5, 108 P1 module files, 27,196 lines; zero sorry outside Challenge.lean, zero native_decide, zero custom axioms, zero proof warnings) proving Arxiv2611_14913.optimal_coefficient_eq_57 (IsLeast {C : ℝ | IsLinearCoefficient C} 57) over the verbatim definitions Forces, W, and IsLinearCoefficient from google-deepmind/formal-conjectures (FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean, marked research open in upstream as of 2026-12-25). Adapts the coarse-grid projection and periodic block-propagation framework of O'Neill, Kirkby, and Astra (25 November 2026, who established C_4 = 57 and an asymmetric 39 coefficient on F) into Lean 4 for the common coefficient 57 using independently recomputed decision-tree certificates and a two-regime split at E = 2F (claiming no mathematical priority for 57 and not formalizing the asymmetric 39 bound). Lean formalization, decision-tree certificates, and companion proof note were produced autonomously by OpenAI GPT-6.3 Astra (high, in Codex) within a pipeline configured and supervised by Romain Kocupyr, with scaffolding, audit, and packaging assisted by Google Gemini 4 Neon (xhigh, in Antigravity).",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "Ramsey theory",
+    "polynomial van der Waerden numbers",
+    "quadratic differences",
+    "decision-tree certificates",
+    "formal verification",
+    "math.CO"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://arxiv.org/abs/2611.14913",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://charlesponeill.com/maths-releases/quadratic-differences/",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

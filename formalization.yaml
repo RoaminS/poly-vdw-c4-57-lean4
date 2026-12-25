@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Formal Proof of the Optimal Four-Color Quadratic Polynomial van der Waerden Coefficient (C_4 = 57) in Lean 4"
+  description: >-
+    Self-contained Lean 4 formalization (v4.36.0, Mathlib fc4f59e5, 108 P1 module files,
+    27,196 lines total; 107 non-Challenge proof modules with zero sorry, zero native_decide,
+    zero custom axioms, and zero proof warnings) proving Arxiv2611_14913.optimal_coefficient_eq_57 :
+    IsLeast {C : ℝ | IsLinearCoefficient C} 57 over the verbatim definitions Forces, W, and
+    IsLinearCoefficient from google-deepmind/formal-conjectures
+    (FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean, Git object
+    996ee90cf9de9a888b016ad1418a9a16f3ce57f5, marked research open in upstream as of 2026-12-25).
+    Prior mathematical resolution: O'Neill, Kirkby, and Astra (25 November 2026,
+    https://charlesponeill.com/maths-releases/quadratic-differences/) previously established the
+    value C_4 = 57 (and a stronger asymmetric 39 coefficient on F) via coarse-grid projection and
+    periodic block propagation; this repository adapts that proof strategy into Lean 4 for the
+    common linear coefficient 57 using independently recomputed decision-tree certificates and a
+    two-regime split at E = 2F, claiming no mathematical priority for 57 and not formalizing the
+    asymmetric 39 bound.
+    The lower bound 57 <= C follows from a 57-letter four-colouring avoiding non-zero square
+    differences for (e, f) = (1, 0) (PolyVdW/Lower.lean). The upper bound IsLinearCoefficient 57
+    reduces to non-negative (E, F) = (|e|, |f|) with E + F > 0 on [0, 57(E + F)] (PolyVdW/Finish.lean),
+    handles the eight degenerate ratios F = jE (1 <= j <= 8) via decision trees j1..j8, closes the
+    far regime E <= 2F on the 358-vertex even-parity grid [0, 10] x [0, 64] (PolyVdW/FarTree.lean),
+    and in the near regime E > 2F uses a 406-vertex even-parity grid [0, 13] x [0, 57]
+    (PolyVdW/NearTree.lean) to force one of 180 15-point periodic blocks refuted for all E > 2F >= 0
+    by strong-induction strip propagation (PolyVdW/Strip.lean, PolyVdW/Block.lean).
+    All 10 adjacency tables and decision-tree refutations (encoded as base-16,384 natural-number
+    streams) are checked inside Lean's kernel by conversion (rfl), without external oracles.
+    Provenance: the Lean 4 formalization, two-regime split, independently recomputed decision trees,
+    and companion proof note were produced autonomously by OpenAI GPT-6.3 Astra (high, in Codex)
+    adapting O'Neill–Kirkby–Astra inside a pipeline configured and supervised by Romain Kocupyr,
+    with workspace scaffolding, heuristic framing, audit, and packaging assisted by Google Gemini 4
+    Neon (xhigh, in Antigravity).
+  authors:
+    - "Romain Kocupyr"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Romain Kocupyr"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D10", "11B25"]
+
+sources:
+  - title: "Exact Values and Bounds for Four Color Quadratic Polynomial van der Waerden Numbers"
+    authors: ["Ishan Kumthekar", "William Gasarch", "William Regli", "Ian Whitehouse"]
+    type: "article"
+    relationship: "background"
+    identifier: "https://arxiv.org/abs/2611.14913"
+    note: >-
+      Formulates the four-colour quadratic polynomial van der Waerden linear coefficient problem
+      and proves the 64E + 10F bound (Theorem 4.3) via projection onto a height-65 rectangle.
+  - title: "The optimal constant for four-colour quadratic van der Waerden numbers"
+    authors: ["Charles O'Neill", "Max Kirkby", "Astra"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "https://charlesponeill.com/maths-releases/quadratic-differences/"
+    note: >-
+      Preprint (25 November 2026) that established the mathematical value C_4 = 57 and a stronger
+      asymmetric 39 coefficient on F via coarse-grid projection and periodic block propagation.
+      This repository adapts that mathematical framework into a self-contained Lean 4 formalization
+      of the common coefficient 57 using independently recomputed decision-tree certificates and a
+      two-regime split at E = 2F; no mathematical priority is claimed and the asymmetric 39 bound
+      is not formalized here.
+  - title: "Formal Conjectures: Arxiv/2611.14913/PolynomialVanDerWaerden.lean"
+    authors: ["The Formal Conjectures Authors"]
+    type: "software"
+    relationship: "other"
+    identifier: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean"
+    license: "Apache-2.0"
+    note: >-
+      Supplies the verbatim definitions (Forces, W, IsLinearCoefficient; Git object
+      996ee90cf9de9a888b016ad1418a9a16f3ce57f5, marked research open in upstream as of 2026-12-25)
+      whose open answer placeholder optimal_coefficient.answer is instantiated to 57 in
+      Arxiv2611_14913.optimal_coefficient_eq_57.
+  - title: "Companion proof note for poly-vdw-c4-57-lean4 (docs/PROOF_v1.md)"
+    authors: ["Romain Kocupyr"]
+    type: "other"
+    relationship: "other"
+    identifier: "https://github.com/RoaminS/poly-vdw-c4-57-lean4/blob/main/docs/PROOF_v1.md"
+    note: >-
+      Bundled in docs/ of this repository. Drafted autonomously by OpenAI GPT-6.3 Astra (high, in
+      Codex) adapting O'Neill–Kirkby–Astra under Romain Kocupyr's pipeline and supervision; Romain
+      Kocupyr did not author the mathematical proof or Lean formalization manually.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Reproduces Forces, W, and IsLinearCoefficient verbatim from
+      FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean (Apache-2.0) and proves
+      Arxiv2611_14913.optimal_coefficient_eq_57 (instantiating the upstream open answer placeholder
+      to 57).
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "Antigravity + Codex + math-research-pipeline-rsi-sim-v4.4 + lean-colab-mcp"
+      models:
+        - "OpenAI GPT-6.3 Astra (high) in Codex"
+        - "Google Gemini 4 Neon (xhigh) in Antigravity"
+  tool_setup: >-
+    Human vs. automated roles:
+    (1) Romain Kocupyr (human) designed and configured the autonomous research pipeline, selected
+    the upstream Formal Conjectures target, supervised execution, audited the build and comparator
+    logs, and approved submission; he did not manually compute the decision-tree certificates or
+    write the Lean proof code.
+    (2) Google Gemini 4 Neon (xhigh, in Antigravity) scanned google-deepmind/formal-conjectures,
+    prepared the sealed workspace, baseline Python verifier, and specialist research prompt
+    (including sign-symmetry reduction and parametric-graph / SAT framing), audited the certified
+    artifacts, and packaged the repository metadata.
+    (3) OpenAI GPT-6.3 Astra (high, in Codex) located O'Neill–Kirkby–Astra's 25 November 2026
+    preprint, designed the two-regime split at E = 2F, independently recomputed the 10 decision-tree
+    certificates (3,074,290 nodes across j1..j8, far, near, including 2,371 block leaves), wrote
+    docs/PROOF_v1.md, authored all 107 non-Challenge Lean 4 modules (PolyVdW/*.lean, PolyVdW.lean,
+    Solution.lean) and the standalone Python verifier (deliverable/verify_v1.py), executed the
+    remote Lean 4.36.0 / Mathlib fc4f59e5 build via lean-colab-mcp (audit/lean_audit_result.json:
+    18,467 Lake jobs, cold compile < 499 s, total remote 1,842.42 s, 0/0/0; Colab comparator ran
+    with --inadvisably-no-sandbox because bwrap was absent, pending Bubblewrap verification on
+    Palomar Registry CI), and ran two read-only automated review sessions (docs/REVIEW_v1.md; no
+    external human peer review).
+    Attribution uncertainty: the boundary between O'Neill–Kirkby–Astra's prior mathematical
+    framework, prompt-seeded heuristics, and autonomous model engineering cannot be sharply
+    partitioned, and whether any independent Lean 4 formalization of C_4 = 57 exists is unknown.
+
+review:
+  status: "self-assessed"
+
+scope:
+  summary: >-
+    Certifies the single sealed declaration Arxiv2611_14913.optimal_coefficient_eq_57
+    (IsLeast {C : ℝ | IsLinearCoefficient C} 57) in Lean 4 v4.36.0 (Challenge.lean / Solution.lean /
+    comparator.json), reproducing Forces, W, and IsLinearCoefficient verbatim from upstream
+    FormalConjectures/Arxiv/2611.14913/PolynomialVanDerWaerden.lean and replacing upstream's open
+    answer placeholder with the concrete numeral 57.
+    All 107 non-Challenge Lean modules compile with zero sorry, zero native_decide, zero custom
+    axioms, and zero proof warnings, using exclusively Lean 4's three standard axioms
+    [propext, Classical.choice, Quot.sound]. Challenge.lean intentionally contains one sorry stub
+    as the Palomar comparator audit surface.
+    Explicit non-claims: mathematical priority for the value 57 belongs to O'Neill, Kirkby, and
+    Astra (25 November 2026); their stronger asymmetric 39 coefficient on F is not formalized here;
+    supplementary Python verification in deliverable/verify_v1.py supplies no axioms to Lean; and
+    whether any independent Lean 4 formalization exists is unknown.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []

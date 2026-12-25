@@ -1,0 +1,26 @@
+# Four-colour quadratic polynomial van der Waerden optimal coefficient C_4 = 57
+# Toolchain: Lean 4.36.0 + Mathlib fc4f59e5
+
+name = "PolyVdW"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "PolyVdW"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

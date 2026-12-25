@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "lean_root": "/content/math_work/fc_arxiv_2611_14913_poly_vdw_v1_work/lean_project",
+  "warm_mode": true,
+  "warm_cache_hit": false,
+  "sync_stats": {
+    "changed": 216,
+    "unchanged": 0,
+    "removed": 0
+  },
+  "targets": [],
+  "cache_get_rc": 0,
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "forbidden_hits": [],
+  "axioms_by_theorem": {
+    "Arxiv2611_14913.optimal_coefficient_eq_57": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bad_axioms": {},
+  "elapsed_seconds": 1842.42
+}

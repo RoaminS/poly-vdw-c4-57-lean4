@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "verdict": "SOLVED_PRIMARY",
+  "primary_closed": true,
+  "closure_reason": "primary target resolved in Lean 4.36 module mode via: ['Arxiv2611_14913.optimal_coefficient_eq_57']",
+  "recommended_action": "RUN_CHECK_SUBMISSION_READY_AND_STOP_FOR_GO",
+  "cycle": 3,
+  "cu_spent_total": 0.2,
+  "cu_budget_max": 15.0,
+  "lean_ok": true,
+  "p1_ok": true,
+  "focus_locked_target": "primary_optimal_C4",
+  "critical_path_remaining": [],
+  "ready_for_lean": [],
+  "falsified_nodes": [],
+  "obstructions_count": 3,
+  "hypotheses_count": 2,
+  "errors": [],
+  "warnings": [],
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "axioms_by_theorem": {
+    "Arxiv2611_14913.optimal_coefficient_eq_57": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "forbidden_hits": [],
+  "bad_axioms": {},
+  "warm_cache_hit": false,
+  "elapsed_seconds": 1842.42,
+  "coefficient_exact": 57,
+  "proof_warnings": 0,
+  "guarded_mutations": 8,
+  "independent_reviews": 2,
+  "active_assignments": 0,
+  "external_publication": false,
+  "comparator_sandbox": false,
+  "comparator_reserve": "bwrap unavailable. Comparator rerun with --inadvisably-no-sandbox.",
+  "authorization": "ACCEPTÉ ≠ GO"
+}
